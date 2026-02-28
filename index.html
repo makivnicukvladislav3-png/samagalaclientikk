@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Samagala Client | Official</title>
+    <style>
+        body { margin: 0; font-family: 'Arial', sans-serif; background: #0a0a0a; color: white; text-align: center; }
+        
+        /* Навигация */
+        nav { padding: 20px; background: #111; display: flex; justify-content: space-around; align-items: center; border-bottom: 2px solid #ff4444; }
+        .logo { font-size: 28px; font-weight: bold; color: #ff4444; letter-spacing: 2px; }
+
+        /* Секция Hero */
+        .hero { padding: 100px 20px; background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('https://i.imgur.com/8Qp6u6E.png'); background-size: cover; }
+        h1 { font-size: 50px; margin-bottom: 10px; }
+        .tagline { color: #888; margin-bottom: 40px; font-size: 1.2rem; }
+
+        /* Кнопка покупки */
+        .btn-buy {
+            padding: 20px 50px;
+            background: #ff4444;
+            color: white;
+            text-decoration: none;
+            font-size: 1.5rem;
+            font-weight: bold;
+            border-radius: 50px;
+            transition: 0.4s;
+            display: inline-block;
+        }
+
+        .btn-buy:hover {
+            background: #ff6666;
+            box-shadow: 0 0 30px rgba(255, 68, 68, 0.6);
+            transform: scale(1.05);
+        }
+
+        .features { display: flex; justify-content: center; gap: 20px; padding: 50px; }
+        .card { background: #151515; padding: 20px; border-radius: 10px; width: 200px; border: 1px solid #333; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">SAMAGALA</div>
+        <a href="#features" style="color: #888; text-decoration: none;">Функции</a>
+    </nav>
+
+    <section class="hero">
+        <h1>SAMAGALA CLIENT</h1>
+        <p class="tagline">Твое преимущество в каждом блоке. Обход лучших античитов.</p>
+        <a href="buy.html" class="btn-buy">КУПИТЬ SAMAGALA</a>
+    </section>
+
+    <section id="features" class="features">
+        <div class="card"><h3>NoRender</h3><p>Убирает лаги и лишние эффекты.</p></div>
+        <div class="card"><h3>AutoCrystal</h3><p>Самый быстрый подрыв кристаллов.</p></div>
+        <div class="card"><h3>Velocity</h3><p>Нулевое отбрасывание при ударах.</p></div>
+    </section>
+
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Купить Samagala Client</title>
+    <style>
+        body { background: #0a0a0a; color: white; font-family: sans-serif; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; flex-direction: column; }
+        .pricing-container { display: flex; gap: 30px; }
+        .price-card { background: #151515; padding: 40px; border-radius: 20px; border: 2px solid #333; text-align: center; width: 250px; transition: 0.3s; }
+        .price-card:hover { border-color: #ff4444; }
+        .price { font-size: 32px; font-weight: bold; color: #ff4444; margin: 20px 0; }
+        .buy-now-btn { background: white; color: black; padding: 10px 20px; text-decoration: none; font-weight: bold; border-radius: 5px; display: block; }
+        .back-link { margin-top: 50px; color: #888; text-decoration: none; }
+    </style>
+</head>
+<body>
+
+    <h1>Выберите подписку Samagala</h1>
+
+    <div class="pricing-container">
+        <div class="price-card">
+            <h2>LITE</h2>
+            <p>На 30 дней</p>
+            <div class="price">499₽</div>
+            <a href="#" class="buy-now-btn" onclick="alert('Переход к платежной системе...')">ВЫБРАТЬ</a>
+        </div>
+
+        <div class="price-card" style="border-color: #ff4444;">
+            <h2>PREMIUM</h2>
+            <p>Навсегда</p>
+            <div class="price">1499₽</div>
+            <a href="#" class="buy-now-btn" style="background: #ff4444; color: white;" onclick="alert('Переход к платежной системе...')">ВЫБРАТЬ</a>
+        </div>
+    </div>
+
+    <a href="index.html" class="back-link">← Вернуться назад</a>
+
+</body>
+</html>
